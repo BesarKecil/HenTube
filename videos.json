@@ -12,12 +12,5 @@
   "src": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
   "title": "Bunga mekar",
   "genre": "Alam"
- },
- {
-  "id": "s3",
-  "type": "url",
-  "src": "https://media.w3.org/2010/05/bunny/trailer.mp4",
-  "title": "Cuplikan Big Buck Bunny",
-  "genre": "Animasi"
  }
 ]
